@@ -54,6 +54,13 @@ The code for both of these design can be found in the code repository. Both of t
 
 **Results**
 ![Top View](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/Top_View.jpg)
+Top View
+
+![](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/Receiver_View.jpg)
+Receiver View
+
+![](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/Transmitter_View.jpg)
+Transmitter View
 
 **Conclusion**
 
