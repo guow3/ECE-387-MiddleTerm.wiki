@@ -14,9 +14,56 @@ Equipment –
 •	Power adaptor
 
 
-Introduction – 
+**Introduction** – 
 	This project serves as a gateway to the multiple applications of wireless communication.  
 
-Background –
+**Background** –
 
 ![](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/Pin%20Assignment.png)
+                    Figure 1: Pin Layout of the RF24 module [1]
+
+         The chip is design to operate at 3.3 V. The other 6 pins can tolerate 5V, thus these pin can be wired up directly to the Arduino. **For the Arduino MEGA the pins go into the following I/O:**
+CE -> D7 (assignable)
+CSN -> D8 (assignable)
+SCK -> D52
+MOSI -> D51
+MISO -> D50
+IRQ -> Unconnected
+**Arduino UNO pin assignment:**
+CE -> D7 (assignable)
+CSN -> D8 (assignable)
+SCK -> D13
+MOSI -> D11
+MISO -> D12
+IRQ -> Unconnected
+
+
+Procedure
+Results
+Conclusion
+
+CSN -> D8 (assignable)
+SCK -> D52
+MOSI -> D51
+MISO -> D50
+IRQ -> Unconnected
+Arduino UNO pin assignment:
+CE -> D7 (assignable)
+CSN -> D8 (assignable)
+SCK -> D13
+MOSI -> D11
+MISO -> D12
+IRQ -> Unconnected
+
+
+**Procedure**
+
+**Results**
+
+**Conclusion**
+
+**Resources**
+[1]"Nrf24L01-2.4GHz-HowTo." Arduino-info -. N.p., n.d. Web. 24 Feb. 2016.
+[2]"Design Goals." Optimized High Speed NRF24L01+ Driver Class Documenation: Optimized High Speed Driver for NRF24L01(+) 2.4GHz Wireless Transceiver. N.p., n.d. Web. 24 Feb. 2016.
+[3]"Getting Started with NRF24L01+ on Arduino." Maniacbug. N.p., 03 Nov. 2011. Web. 24 Feb. 2016.
+[4]"RadioHead: RadioHead Packet Radio Library for Embedded Microprocessors." RadioHead: RadioHead Packet Radio Library for Embedded Microprocessors. N.p., n.d. Web. 24 Feb. 2016.
