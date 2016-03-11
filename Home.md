@@ -41,6 +41,11 @@ MISO -> D12
 IRQ -> Unconnected
 
 **Procedure**
+![](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/TransmitterDiagram.png)
+Transmitter Schematics
+
+![](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/ReceiverDiagram.png)
+Receiver Schematics
 
 **Results**
 
