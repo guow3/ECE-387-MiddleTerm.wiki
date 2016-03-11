@@ -40,7 +40,7 @@ MOSI -> D11
 MISO -> D12
 IRQ -> Unconnected
 
-RF stands for radio frequency, which are electromagnetic wave with the frequency between 3kHz to 300 GHz. The nRF24L01+ module operates between 2.4GHz and 2.525Ghz. Wifi channels operate between 2.4GHz and 2.5Ghz. To avoid interference with wifi channel the RF should be o
+RF stands for radio frequency, which are electromagnetic wave with the frequency between 3kHz to 300 GHz. The nRF24L01+ module operates between 2.4GHz and 2.525Ghz. Wifi channels operate between 2.4GHz and 2.5Ghz. To avoid interference with wifi channel the RF should be set to operate in the upper 25 channels.
 
 
 **Procedure**
@@ -50,7 +50,7 @@ Transmitter Schematics
 ![](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/ReceiverDiagram.png)
 Receiver Schematics
 
-The code for both of these design can be found in the code repository. Both of these code use the RF24 library, which can be downloaded with the Arduino IDE through library manager or from TMRh20 github page [2].
+The code for both of these design can be found in the code repository. Both of these code use the RF24 library, which can be downloaded with the Arduino IDE through library manager or from TMRh20 github page [2]. Once everything is wired up according to the schematics, the wireless control should be up and operating.
 
 **Results**
 
@@ -60,11 +60,13 @@ The code for both of these design can be found in the code repository. Both of t
 **Resources**
 
 [1]"Nrf24L01-2.4GHz-HowTo." Arduino-info -. N.p., n.d. Web. 24 Feb. 2016.
+[https://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo](https://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo)
 
 [2]"Design Goals." Optimized High Speed NRF24L01+ Driver Class Documenation: Optimized High Speed Driver for NRF24L01(+) 2.4GHz Wireless Transceiver. N.p., n.d. Web. 24 Feb. 2016.
+[https://tmrh20.github.io/RF24/](https://tmrh20.github.io/RF24/)
 
 [3]"Getting Started with NRF24L01+ on Arduino." Maniacbug. N.p., 03 Nov. 2011. Web. 24 Feb. 2016.
+[https://maniacbug.wordpress.com/2011/11/02/getting-started-rf24/](https://maniacbug.wordpress.com/2011/11/02/getting-started-rf24/)
 
-[4]"RadioHead: RadioHead Packet Radio Library for Embedded Microprocessors." RadioHead: RadioHead Packet Radio Library for Embedded Microprocessors. N.p., n.d. Web. 24 Feb. 2016.
-
-[5]"NRF24L01+." / 2.4GHz RF / Products / Home. N.p., n.d. Web. 24 Feb. 2016. 
+[4]"NRF24L01+." / 2.4GHz RF / Products / Home. N.p., n.d. Web. 24 Feb. 2016. 
+[http://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P](http://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P)
