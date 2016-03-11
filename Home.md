@@ -8,10 +8,11 @@ Equipment –
 •	Breadboard
 •	6x 220 ohms resistor
 •	3x button switches
-•	3x LED
+•	3x LED or 1 RGB LED
 •	2x 10uF Capacitor
 •	Power Module
 •	Power adaptor
+*       Multimeter
 
 
 **Introduction** – 
