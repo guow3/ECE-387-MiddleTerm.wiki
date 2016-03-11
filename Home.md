@@ -40,6 +40,7 @@ MOSI -> D11
 MISO -> D12
 IRQ -> Unconnected
 
+RF stands for radio frequency, which are electromagnetic wave with the frequency between 3kHz to 300 GHz. The nRF24L01+ module operates between 2.4GHz and 2.525Ghz. Wifi channels operate between 2.4GHz and 2.5Ghz. To avoid interference with wifi channel the RF should be o
 
 
 **Procedure**
@@ -50,6 +51,7 @@ Transmitter Schematics
 Receiver Schematics
 
 The code for both of these design can be found in the code repository. Both of these code use the RF24 library, which can be downloaded with the Arduino IDE through library or from TMRh20 github page [2].
+
 **Results**
 
 
