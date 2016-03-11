@@ -54,6 +54,9 @@ Receiver Schematics
 **Resources**
 
 [1]"Nrf24L01-2.4GHz-HowTo." Arduino-info -. N.p., n.d. Web. 24 Feb. 2016.
+
 [2]"Design Goals." Optimized High Speed NRF24L01+ Driver Class Documenation: Optimized High Speed Driver for NRF24L01(+) 2.4GHz Wireless Transceiver. N.p., n.d. Web. 24 Feb. 2016.
+
 [3]"Getting Started with NRF24L01+ on Arduino." Maniacbug. N.p., 03 Nov. 2011. Web. 24 Feb. 2016.
+
 [4]"RadioHead: RadioHead Packet Radio Library for Embedded Microprocessors." RadioHead: RadioHead Packet Radio Library for Embedded Microprocessors. N.p., n.d. Web. 24 Feb. 2016.
