@@ -20,6 +20,7 @@ Equipment –
 **Background** –
 
 ![](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/Pin%20Assignment.png)
+
                     Figure 1: Pin Layout of the RF24 module [1]
 
          The chip is design to operate at 3.3 V. The other 6 pins can tolerate 5V, thus these pin can be wired up directly to the Arduino. **For the Arduino MEGA the pins go into the following I/O:**
