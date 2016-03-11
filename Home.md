@@ -18,3 +18,4 @@ Introduction –
 	This project serves as a gateway to the multiple applications of wireless communication.  
 
 Background –
+![](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/Pin%20Assignment.png)
