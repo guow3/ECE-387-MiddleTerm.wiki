@@ -40,6 +40,8 @@ MOSI -> D11
 MISO -> D12
 IRQ -> Unconnected
 
+
+
 **Procedure**
 ![](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/TransmitterDiagram.png)
 Transmitter Schematics
@@ -47,7 +49,9 @@ Transmitter Schematics
 ![](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/ReceiverDiagram.png)
 Receiver Schematics
 
+The code for both of these design can be found in the code repository. Both of these code use the RF24 library, which can be downloaded with the Arduino IDE through library or from TMRh20 github page [2].
 **Results**
+
 
 **Conclusion**
 
@@ -60,3 +64,5 @@ Receiver Schematics
 [3]"Getting Started with NRF24L01+ on Arduino." Maniacbug. N.p., 03 Nov. 2011. Web. 24 Feb. 2016.
 
 [4]"RadioHead: RadioHead Packet Radio Library for Embedded Microprocessors." RadioHead: RadioHead Packet Radio Library for Embedded Microprocessors. N.p., n.d. Web. 24 Feb. 2016.
+
+[5]"NRF24L01+." / 2.4GHz RF / Products / Home. N.p., n.d. Web. 24 Feb. 2016. 
