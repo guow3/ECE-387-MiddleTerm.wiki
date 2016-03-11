@@ -40,25 +40,6 @@ MOSI -> D11
 MISO -> D12
 IRQ -> Unconnected
 
-
-Procedure
-Results
-Conclusion
-
-CSN -> D8 (assignable)
-SCK -> D52
-MOSI -> D51
-MISO -> D50
-IRQ -> Unconnected
-Arduino UNO pin assignment:
-CE -> D7 (assignable)
-CSN -> D8 (assignable)
-SCK -> D13
-MOSI -> D11
-MISO -> D12
-IRQ -> Unconnected
-
-
 **Procedure**
 
 **Results**
