@@ -53,7 +53,7 @@ Receiver Schematics
 The code for both of these design can be found in the code repository. Both of these code use the RF24 library, which can be downloaded with the Arduino IDE through library manager or from TMRh20 github page [2]. Once everything is wired up according to the schematics, the wireless control should be up and operating.
 
 **Results**
-
+![Top View](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/Top_View.jpg)
 
 **Conclusion**
 
