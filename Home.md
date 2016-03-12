@@ -59,24 +59,26 @@ The code for both of these design can be found in the code repository. Both of t
 
 **Code Explanation**
 The basic operation of the nRF24L01+ can be performed using the following functions:
-RF24 (uint8_t _cepin, uint8_t _cspin) - 
 
-begin (void) - 
+RF24 (uint8_t _cepin, uint8_t _cspin) - Creates the module driver by setting the ce and csn pin in the argument.
 
-startListening(void) -
+begin (void) - Begin operation of the module
 
-stopListening(void) -
+startListening(void) - Start listening oon the pipes opened for reading
 
-available(void) -
+stopListening(void) - Stop listening for messages and switches to transmit mode
 
-read (void *buf, uint8_t len) -
+available(void) - Checks for data that is available to be read
 
-write (const void *buf, uint8_t len) -
+read (void *buf, uint8_t len) - Read the data on the reading pipe
 
-openWritingPipe (const uint8_t *address) -
+write (const void *buf, uint8_t len) - Writes data to the writing pipe
 
-openReadingPipe (uint8_t number, const uint8_t *address) -
+openWritingPipe (const uint8_t *address) - Opens a pipe for writing.
 
+openReadingPipe (uint8_t number, const uint8_t *address) - Opens a pipe for writing.
+
+Additional details and other functions can be found in tmrh20's github page[2].
 
 **Results**
 ![Top View](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/Top_View.jpg)
