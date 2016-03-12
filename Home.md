@@ -65,6 +65,7 @@ Receiver View
 Transmitter View
 
 The code I created did not work. The transmitter arduino is registering my input, however the message (msg) is not being received by the receiver arduino. The methods I used to debug my hardware and software are list below:
+* Double checking pin assignments
 * Checking wire continuity with multi-meter
 * Using Example code from tmrh20 library
 * Adding bypass capacitors to filter out transient voltage/current
