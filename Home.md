@@ -64,6 +64,7 @@ Receiver View
 ![](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/Transmitter_View.jpg)
 Transmitter View
 
+The code I created did not work. The transmitter arduino is registering my input, however the message (msg) is not being received by the receiver arduino.   
 
 **Conclusion**
 
