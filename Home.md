@@ -44,6 +44,9 @@ IRQ -> Unconnected
 
 RF stands for radio frequency, which are electromagnetic wave with the frequency between 3kHz to 300 GHz. The nRF24L01+ module operates between 2.4GHz and 2.525Ghz. Wifi channels operate between 2.4GHz and 2.5Ghz. To avoid interference with wifi channel the RF should be set to operate in the upper 25 channels.
 
+Bypass Capacitors/Transient Current - 
+
+
 
 **Procedure**
 ![](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/TransmitterDiagram.png)
