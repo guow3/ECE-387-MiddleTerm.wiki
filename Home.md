@@ -60,14 +60,23 @@ The code for both of these design can be found in the code repository. Both of t
 **Code Explanation**
 The basic operation of the nRF24L01+ can be performed using the following functions:
 RF24 (uint8_t _cepin, uint8_t _cspin) - 
+
 begin (void) - 
+
 startListening(void) -
+
 stopListening(void) -
+
 available(void) -
+
 read (void *buf, uint8_t len) -
+
 write (const void *buf, uint8_t len) -
+
 openWritingPipe (const uint8_t *address) -
+
 openReadingPipe (uint8_t number, const uint8_t *address) -
+
 
 **Results**
 ![Top View](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/Top_View.jpg)
