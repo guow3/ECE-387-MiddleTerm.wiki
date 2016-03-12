@@ -64,7 +64,16 @@ Receiver View
 ![](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/Transmitter_View.jpg)
 Transmitter View
 
-The code I created did not work. The transmitter arduino is registering my input, however the message (msg) is not being received by the receiver arduino.   
+The code I created did not work. The transmitter arduino is registering my input, however the message (msg) is not being received by the receiver arduino. The methods I used to debug my hardware and software are list below:
+* Checking wire continuity with multi-meter
+* Using Example code from tmrh20 library
+* Adding bypass capacitors to filter out transient voltage/current
+* Using a external power supply
+* Communication between Mega and Uno instead of Mega and Mega
+* Connecting the SCK, MOSI, and MISO to header pins instead of I/O pins
+* Replacing modules
+
+    
 
 **Conclusion**
 
