@@ -44,7 +44,7 @@ IRQ -> Unconnected
 
 RF stands for radio frequency, which are electromagnetic wave with the frequency between 3kHz to 300 GHz. The nRF24L01+ module operates between 2.4GHz and 2.525Ghz. Wifi channels operate between 2.4GHz and 2.5Ghz. To avoid interference with wifi channel the RF should be set to operate in the upper 25 channels.
 
-Bypass Capacitors/Transient Current - 
+Bypass Capacitors/Transient Current - Every components that changes from one state to another have transient current. In ICs these sources are transistors. Due to parasitics and transient current, a voltage spike will occur in the power supply, which can caused system failure or a degrade in performances. Using a bypass capacitor allows voltage spikes to charge the capacitor and supply voltage when there a brief period of insufficient voltage. Based on Nordic's data sheet,it is recommend to use a 4.7uF capacitor in parallel to a smaller capacitor [4]. The larger capacitor is mainly for low frequency transient voltage and the smaller capacitor is for high frequency transient voltage.      
 
 
 
