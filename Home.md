@@ -100,9 +100,10 @@ The code I created did not work. The transmitter arduino is registering my input
 * Connecting the SCK, MOSI, and MISO to header pins instead of I/O pins
 * Replacing modules
 
+I briefly manage to get these modules to work with the help of my group member at his apartment. However, as soon I got back to my apartment, with the same setup, the modules fail to communicate.
     
-
 **Conclusion**
+For me these modules were extremely hard to get working correctly. It seems like environmental or other factors are hindering the operation of this module. With more time and patience I would investigate the cause. However, this would be a huge time sink.   
 
 **Resources**
 
