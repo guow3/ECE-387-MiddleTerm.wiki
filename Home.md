@@ -10,13 +10,14 @@ Equipment –
 •	3x button switches
 •	3x LED or 1 RGB LED
 •	2x 10uF Capacitor
+•       2x 100nF Capacitor
 •	Power Module
-•	Power adaptor
-*       Multimeter
+•	Power adapter
+•       Multi-meter
 
 
 **Introduction** – 
-	This project serves as a gateway to the multiple applications of wireless communication. I will be create designing a simple wireless remote. Three buttons will be set up on the transmitter node and three LEDs will be set up on the receiver node. Pushing a button on the transmitter node will corresponding to a LED on the receiver node. This a simple project to get familiar with wireless communication between two arudinos.  
+	This project serves as a gateway to the multiple applications of wireless communication. I will be create designing a simple wireless remote. Three buttons will be set up on the transmitter node and three LEDs will be set up on the receiver node. Pushing a button on the transmitter node will corresponding to a LED on the receiver node. This a simple project to get familiar with wireless communication between two arudinos. This code is created using tmrh20's Getting Started code as reference. 
 
 **Background** –
 
@@ -62,6 +63,7 @@ Receiver View
 
 ![](https://raw.githubusercontent.com/guow3/ECE-387-MiddleTerm/master/Transmitter_View.jpg)
 Transmitter View
+
 
 **Conclusion**
 
