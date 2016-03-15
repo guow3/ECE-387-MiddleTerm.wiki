@@ -105,16 +105,3 @@ I briefly manage to get these modules to work with the help of my group member a
 **Conclusion**
 For me, these modules were extremely hard to get working correctly. It seems like environmental or other factors are hindering the operation of this module. With more time and patience I would investigate the cause. However, this would be a huge time sink.   
 
-**Resources**
-
-[1]"Nrf24L01-2.4GHz-HowTo." Arduino-info -. N.p., n.d. Web. 24 Feb. 2016.
-[https://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo](https://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo)
-
-[2]"Design Goals." Optimized High Speed NRF24L01+ Driver Class Documenation: Optimized High Speed Driver for NRF24L01(+) 2.4GHz Wireless Transceiver. N.p., n.d. Web. 24 Feb. 2016.
-[https://tmrh20.github.io/RF24/](https://tmrh20.github.io/RF24/)
-
-[3]"Getting Started with NRF24L01+ on Arduino." Maniacbug. N.p., 03 Nov. 2011. Web. 24 Feb. 2016.
-[https://maniacbug.wordpress.com/2011/11/02/getting-started-rf24/](https://maniacbug.wordpress.com/2011/11/02/getting-started-rf24/)
-
-[4]"NRF24L01+." / 2.4GHz RF / Products / Home. N.p., n.d. Web. 24 Feb. 2016. 
-[http://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P](http://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P)
